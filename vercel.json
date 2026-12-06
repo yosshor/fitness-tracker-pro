@@ -1,4 +1,13 @@
 {
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "Access-Control-Allow-Origin", "value": "https://trainer.yosshor.com" },
+        { "key": "Vary", "value": "Origin" }
+      ]
+    }
+  ],
   "rewrites": [
     { "source": "/privacy.html", "destination": "/privacy.html" },
     { "source": "/((?!.*\\.).*)", "destination": "/index.html" }
